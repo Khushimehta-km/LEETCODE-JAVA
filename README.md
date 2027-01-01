@@ -14,6 +14,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/Khushimehta-km/LEETCODE-JAVA/tree/main/0001-two-sum/) | Easy |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Khushimehta-km/LEETCODE-JAVA/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
+| [0056-merge-intervals](https://github.com/Khushimehta-km/LEETCODE-JAVA/tree/master/0056-merge-intervals) |
 | [0189-rotate-array](https://github.com/Khushimehta-km/LEETCODE-JAVA/tree/main/0189-rotate-array/) | Medium |
 | [0268-missing-number](https://github.com/Khushimehta-km/LEETCODE-JAVA/tree/main/0268-missing-number/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/Khushimehta-km/LEETCODE-JAVA/tree/master/0485-max-consecutive-ones) |
@@ -67,6 +68,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/Khushimehta-km/LEETCODE-JAVA/tree/master/0056-merge-intervals) |
 | [0268-missing-number](https://github.com/Khushimehta-km/LEETCODE-JAVA/tree/main/0268-missing-number/) | Easy |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/Khushimehta-km/LEETCODE-JAVA/tree/main/1838-frequency-of-the-most-frequent-element/) | Medium |
 ## Prefix Sum
@@ -86,4 +88,8 @@
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/Khushimehta-km/LEETCODE-JAVA/tree/main/0268-missing-number/) | Easy |
+## Quicksort
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/Khushimehta-km/LEETCODE-JAVA/tree/master/0056-merge-intervals) |
 <!---LeetCode Topics End-->
